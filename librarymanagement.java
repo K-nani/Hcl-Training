@@ -16,8 +16,8 @@ public class librarymanagement {
         b1.returnb(1);
         lib1.calculatelatereturn(Date.valueOf("2026-12-31"));
 
-        // b1.borrowb(2);
-        // lib1.setdates(2, Date.valueOf("2026-12-03"), Date.valueOf("2026-12-31"));
+        b1.borrowb(2);
+        lib1.setdates(2, Date.valueOf("2026-12-03"), Date.valueOf("2026-12-31"));
         
     }
 }
