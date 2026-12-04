@@ -16,8 +16,8 @@ public class librarymanagement {
         b1.returnb(1);
         lib1.calculatelatereturn(Date.valueOf("2026-12-31"));
 
-        // b1.borrowb(2);
-        // lib1.setdates(2, Date.valueOf("2026-12-03"), Date.valueOf("2026-12-31"));
+        b1.borrowb(2);
+        lib1.setdates(2, Date.valueOf("2026-12-03"), Date.valueOf("2026-12-31"));
         
     }
 }
@@ -83,6 +83,6 @@ class librarian extends book{
             System.out.println("Book unavailable. "+bookavilb);
         
         else
-            System.out.println("Book available."+bookavilb);}
-    // }
+            System.out.println("Book available."+bookavilb);
+     }
 }
