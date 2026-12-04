@@ -83,6 +83,6 @@ class librarian extends book{
             System.out.println("Book unavailable. "+bookavilb);
         
         else
-            System.out.println("Book available."+bookavilb);}
-    // }
+            System.out.println("Book available."+bookavilb);
+     }
 }
