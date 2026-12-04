@@ -78,11 +78,11 @@ class librarian extends book{
             System.out.println("Book returned on time.");
     }
 
-    // void bookavailability(){
-    //     if (bookavilb<=0) 
-    //         System.out.println("Book unavailable. "+bookavilb);
+    void bookavailability(){
+        if (bookavilb<=0) 
+            System.out.println("Book unavailable. "+bookavilb);
         
-    //     else
-    //         System.out.println("Book available."+bookavilb);
+        else
+            System.out.println("Book available."+bookavilb);}
     // }
 }
