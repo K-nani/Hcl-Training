@@ -4,9 +4,9 @@ class unique_num{
         int n=arr.length, res=0;
         for(int i=0;i<n;i++){
             res=res^arr[i];
-            System.out.println("The  number is: "+res);
+           // System.out.println("The  number is: "+res);
         }
-        //System.out.println("The unique number is: "+res);
+        System.out.println("The unique number is: "+res);
     }
     
 }
