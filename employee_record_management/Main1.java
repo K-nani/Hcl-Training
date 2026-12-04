@@ -43,10 +43,10 @@ class employee{
             System.out.println("\nemployee data not found to update.");
     }
 
-    // void deleteempdata(int id){
-    //     if(empdata.containsKey(id))
-    //         empdata.remove(id);
-    //     else
-    //         System.out.println("\nemployee data not found to delete.");
-    // }
+    void deleteempdata(int id){
+        if(empdata.containsKey(id))
+            empdata.remove(id);
+        else
+            System.out.println("\nemployee data not found to delete.");
+    }
 }
