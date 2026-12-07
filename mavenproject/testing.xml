@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Student Test Suite">
+
+    <test name="Student Service Tests">
+        <classes>
+            <class name="org.project.service.StudentServiceTestNg"/>
+        </classes>
+    </test>
+
+</suite>
